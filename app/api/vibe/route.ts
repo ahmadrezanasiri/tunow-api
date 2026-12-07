@@ -14,7 +14,7 @@ import {
 export const runtime = 'nodejs';
 
 const GEMINI_MODEL_URL =
-  'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent';
+  'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent';
 
 const ALLOWED_IMAGE_MIME_TYPES = new Set([
   'image/jpeg',
